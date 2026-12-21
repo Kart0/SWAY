@@ -69,6 +69,9 @@ deps.modmenu = "21.0.0-beta.1"
 deps.minecraft = "26.4"
 deps.fabric-api = "0.169.3+26.4"
 deps.modmenu = "22.0.0-rc.1"
+# 26.4.1 changes nothing Sway uses, so the 26.4 jar runs on both.
+deps.minecraft-range = ">=26.4 <=26.4.1"
+publish.additionalVersions = ["26.4.1"]
 
 [forge]
 
@@ -112,3 +115,4 @@ deps.neoforge = "26.3.0.7-beta"
 [neoforge."26.4"]
 deps.minecraft = "26.4"
 deps.neoforge = "26.4.0.19-beta"
+publish.additionalVersions = ["26.4.1"]

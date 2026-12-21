@@ -12,7 +12,8 @@ platform {
 	loader = "fabric-m"
 	dependencies {
 		required("minecraft") {
-			fabricLikeVersionRange = prop("deps.minecraft")
+			fabricLikeVersionRange =
+				if (sc.properties.contains("deps.minecraft-range")) prop("deps.minecraft-range") else prop("deps.minecraft")
 		}
 		required("fabric-api") {
 			slug("fabric-api")
